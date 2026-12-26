@@ -27,7 +27,7 @@ WT Hub получает телеметрию по локальному инте�
 
 [Releases](https://github.com/DeWut/WThub/releases).
 
-[Изменения v45](RELEASE_NOTES.md) · [Сторонние компоненты](THIRD_PARTY_NOTICES.md)
+[Сторонние компоненты](THIRD_PARTY_NOTICES.md)
 
 ### Связь
 
